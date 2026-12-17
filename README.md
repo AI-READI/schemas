@@ -43,13 +43,13 @@ This repository contains the schemas that applications in the AI-READI project u
 Install the dependencies with:
 
 ```bash
-yarn install
+pnpm install
 ```
 
 Run the development server with:
 
 ```bash
-yarn dev
+pnpm dev
 ```
 
 ## Contributing
