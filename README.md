@@ -40,6 +40,8 @@ This repository contains the schemas that applications in the AI-READI project u
 
 ### Prerequisites/Dependencies
 
+This project uses Node.js 24.13.0 and pnpm 12.29.0. Both versions are pinned in `mise.toml`. If you use [mise](https://mise.jdx.dev), run `mise install` to install them.
+
 Install the dependencies with:
 
 ```bash
